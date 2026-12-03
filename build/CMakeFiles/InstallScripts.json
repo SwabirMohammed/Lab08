@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/haka/ceng203/Lab08/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
